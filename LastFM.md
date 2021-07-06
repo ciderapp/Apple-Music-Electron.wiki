@@ -1,7 +1,7 @@
 # LastFM Support!
 Setting up LastFM is easy as visting a site and copying your auth key!
 
-1. Visit this site and allow access! https://www.last.fm/api/auth?api_key=174905d201451602407b428a86e8344d
+1. Visit [this site](https://www.last.fm/api/auth?api_key=174905d201451602407b428a86e8344d) and allow access! 
 
 ![](https://raw.githubusercontent.com/cryptofyre/Apple-Music-Electron/gh-pages/Screenshot%202021-07-05%20215416.png)
 
