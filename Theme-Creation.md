@@ -1,12 +1,12 @@
 # Creating a Theme for Apple-Music-Electron
 
-Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however if you wish to get one added to the application you will need to read this guide.
+Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however, if you wish to get one added to the application you will need to read this guide.
 
 ## Useful Bits for Building Themes
 
 * Use the default themes to help you as an example.
 * You can view the default stylesheet for Apple Music [here](https://pastebin.com/raw/WrHmjX2c).
-* Use @media (prefers-color-scheme:light) and @media (prefers-color-scheme:dark) to distinguish your theme. You can decide to make your theme just for dark mode users or vice-versa, or you could make your theme for both light and dark mode users, it's entirely up to you.
+* Use `@media (prefers-color-scheme:light)` and `@media (prefers-color-scheme:dark)` to distinguish your theme. You can decide to make your theme just for dark mode users or vice-versa, or you could make your theme for both light and dark mode users, it's entirely up to you.
 
 ## Requirements Needed for Themes
 
@@ -14,4 +14,4 @@ Any user who has a bit of experience can go ahead and create a theme. You can cr
 * All themes should show clearly in the file which mode they are built for (Light/Dark) with media tags being used appropriately (see below).
 * All themes should work correctly on any hardware and should not be dependant on any modules and/or elements of an operating system.
 
-Once you are ready with your theme, go to [here](https://github.com/cryptofyre/Apple-Music-Electron-Themes) and follow the instructions in the READ-ME file.
+Once you are ready with your theme, go to [here](https://github.com/cryptofyre/Apple-Music-Electron-Themes) and follow the instructions in the README file.
