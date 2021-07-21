@@ -33,7 +33,7 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 ## Common Issues
 
 **Authentication Issues**
-_This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below._
+* _This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below._
 * If you are on Version [2.3.0](https://github.com/cryptofyre/Apple-Music-Electron/releases/tag/v2.3.0) then the following steps should fix this issue:
 * Enabling `disableCORS` in the `config.json` file. This can be found in `Documents/Apple Music` if you are on Windows, `config/'Apple Music'` on Linux and `Library/Application Support/Apple Music/` for MacOS.
 * If this does not resolve your issue it is recommended to upgrade to the latest beta version which can be found [here](https://github.com/cryptofyre/Apple-Music-Electron/releases/tag/v2.4.0-beta4).
