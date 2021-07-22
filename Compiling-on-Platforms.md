@@ -1,7 +1,7 @@
 ## How to compile Apple Music Electron
-For most platforms, this is extremely straightforward as it only requires 3 simple CLI commands to get it up and running.
+For most platforms, this is extremely straightforward as it only requires ~~3~~ **1** simple CLI commands to get it up and running.
 
-Run the below commands to compile but if that doesn't work continue reading.
+Run the command below to compile but if that doesn't work continue reading.
 
 ### Requirements:
 * [Node.JS](https://nodejs.org/) (13+ preferably.)
@@ -9,16 +9,21 @@ Run the below commands to compile but if that doesn't work continue reading.
 * [Visual Studio](https://visualstudio.microsoft.com/) (if on Windows)
 * Simple Command Line Knowledge
 
-Once you have those items on your machine, enter the commands below. However, if you run into compilation issues please report them in [Issues](https://github.com/cryptofyre/Apple-Music-Electron/issues)
+Once you have those items on your machine, enter the command below. However, if you run into compilation issues please report them in [Issues](https://github.com/cryptofyre/Apple-Music-Electron/issues)
 <br />
 
 
 
+Linux/macOS
 ```
-git clone https://github.com/cryptofyre/Apple-Music-Electron.git
-
-yarn install
-
-yarn dist
+git clone https://github.com/cryptofyre/Apple-Music-Electron.git && cd Apple-Music-Electron && yarn install && yarn dist
 ```
+
+Windows (Powershell)
+```
+git clone https://github.com/cryptofyre/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn dist
+```
+
+
+
 After you compile your app, it should be in the source directory inside the `dist` folder.
