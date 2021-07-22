@@ -7,6 +7,7 @@ Run the command below to compile but if that doesn't work continue reading.
 * [Node.JS](https://nodejs.org/) (13+ preferably.)
 * [yarn](https://www.npmjs.com/package/yarn)
 * [Visual Studio](https://visualstudio.microsoft.com/) (if on Windows)
+* [Git](https://git-scm.com/) (if on Windows)
 * Simple Command Line Knowledge
 
 Once you have those items on your machine, enter the command below. However, if you run into compilation issues please report them in [Issues](https://github.com/cryptofyre/Apple-Music-Electron/issues)
