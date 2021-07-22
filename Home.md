@@ -23,17 +23,17 @@
 This wiki will contain all the knowledge and instructions to compiling Apple Music Electron and or debugging to submit a issue report so that I can fix it or another contributor can fix it.
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-
 
 
 ## App Credits and Disclaimers
 
 ### Credits
-[cryptofyre](https://github.com/cryptofyre), [Core](https://github.com/coredev-uk), [devilAPI](https://github.com/devilAPI), [Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for electron), and more!
+[cryptofyre](https://github.com/cryptofyre),
+[Core](https://github.com/coredev-uk),
+[devilAPI](https://github.com/devilAPI),[Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for electron), and to all contributors!
+<a href="https://github.com/cryptofyre/apple-music-electron/graphs/contributors">
+<img src="https://contributors-img.web.app/image?repo=cryptofyre/apple-music-electron"/>
+</a>
 
 ### Disclaimer
 *I do not intend to compete in any way with Apple. Apple owns the right to the Apple logo, Apple Music, Apple Music Logo,
