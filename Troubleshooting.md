@@ -5,7 +5,9 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 * The logging file can be found at `%APPDATA%\Apple Music\logs\main.log`. This file should contain all you need to see what is causing issues in the application. The log file will show you what active function is being run and when CSS/JS is loaded. It overrides the `console.log` function, so if you add them in your code, it will be logged to the file.
 
 ## **Auth Mode**
-* Authmode is just used for to help resolve login issues. All you need to do is enable the configuration option `authMode` or in the new UI, there's a checkbox for it. **This should be disabled after login, it will cause issues if its enabled through normal application use.**
+ * Authmode is just used for to help resolve login issues. All you need to do is enable the configuration option `authMode` or in the new UI, there's a checkbox for it. **This should be disabled after login, it will cause issues if its enabled through normal application use.**
+
+
 
 ## **Clean Installation**
 * A simple clean installation can be done by uninstalling the application (on Windows this can be done the System Setting) and clearing all application data:
@@ -32,10 +34,23 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 
 ## Common Issues
 
-**Authentication Issues**
+### **Authentication Issues**
 * _This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below._
-* If you are on Version [2.3.0](https://github.com/cryptofyre/Apple-Music-Electron/releases/tag/v2.3.0) then the following steps should fix this issue:
+
+#### To fix
+<details>
+  <summary>2.4.0 or greater </summary>
+
+* If you have done the previous and/or you are already on the v2.4.0 beta, then by simply turning on `authMode `in the settings menu which can be accessed by doing `CTRL + Alt + S` ( or `⌘ + ⌥ + S` on a Mac) or through clicking on your profile picture and clicking App Settings. `authMode `should only be enabled for login in and should be disabled for the rest of the time. However, if it does run better for you with `authMode`, leave it on.
+
+</details>
+<details>
+  <summary>2.3.0 or lower</summary>
+  
 * Enabling (setting to `true`) `disableCORS` in the `config.json` file. This can be found in `Documents/Apple Music` if you are on Windows, `config/'Apple Music'` on Linux and `Library/Application Support/Apple Music/` for MacOS.
+
 * If this does not resolve your issue it is recommended to upgrade to the latest beta version which can be found [here](https://github.com/cryptofyre/Apple-Music-Electron/releases/tag/v2.4.0-beta4).
 
-* If you have done the previous and/or you are already on the v2.4.0 beta, then by simply turning on authMode in the settings menu which can be accessed through clicking on your profile picture and clicking App Settings. authMode should only be enabled for login in and should be disabled for the rest of the time. However, if it does run better for you with authMode, leave it on.
+
+</details>
+
