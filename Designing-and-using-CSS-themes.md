@@ -1,5 +1,5 @@
 ### Designing your own CSS theme is pretty advanced so if your unable to do it then don't do it.
-However, if you are indeed capable of making CSS themes you can use the template in the `assets/` in the source directory named `default_style.css`
+However, if you are indeed capable of making CSS themes you can use the [template](https://github.com/cryptofyre/Apple-Music-Electron-Themes) in the theme repo's root directory file named `Template.css`
 
 Once your done designing and making your theme make a PR to this [repository](https://github.com/cryptofyre/Apple-Music-Electron-Themes) in the repo's root directory.
 
