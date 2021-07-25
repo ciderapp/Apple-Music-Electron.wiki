@@ -17,15 +17,15 @@ Once you have those items on your machine, enter the command below. However, if 
 
 Linux/macOS
 ```
-git clone --recursive https://github.com/cryptofyre/Apple-Music-Electron.git
+git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git
 cd Apple-Music-Electron
 yarn install
 yarn dist
 ```
 
-Windows (Powershell)
+Windows (Powershell One Liner)
 ```
-git clone --recursive https://github.com/cryptofyre/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn dist
+git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn dist
 ```
 
 
