@@ -2,8 +2,13 @@
 
 Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however, if you wish to get one added to the application you will need to read this guide.
 
-## Useful Bits for Building Themes
+## Essential Instructions
+1. Make a theme using a template or design your own.
+2. Make a PR with the theme you created in the root of the repository.
+3. Submit the PR (Please include screenshots and accommodate Glasstron).
+4. If the PR is merged your theme will now be a part of Apple Music Electron, Congratulations!
 
+## Useful Bits for Building Themes
 * Use the default themes to help you as an example.
 * You can view the default stylesheet for Apple Music [here](https://pastebin.com/raw/WrHmjX2c).
 * Use `@media (prefers-color-scheme:light)` and `@media (prefers-color-scheme:dark)` to distinguish your theme. You can decide to make your theme just for dark mode users or vice-versa, or you could make your theme for both light and dark mode users, it's entirely up to you.
