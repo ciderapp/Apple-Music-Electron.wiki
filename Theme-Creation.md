@@ -1,6 +1,6 @@
 # Creating a Theme for Apple-Music-Electron
 
-Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however, if you wish to get one added to the application you will need to read this guide.
+Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however, if you wish to get one added to the application you will need to read this guide. View our themes repo [here](https://github.com/Apple-Music-Electron/Apple-Music-Electron-Themes).
 
 ## Instructions
 1. Make a theme using a template or design your own, make sure to place references and information surrounding the theme at the top of the file.
