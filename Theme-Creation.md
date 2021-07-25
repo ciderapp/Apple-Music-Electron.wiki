@@ -3,7 +3,7 @@
 Any user who has a bit of experience can go ahead and create a theme. You can create your own custom one and use it for yourself, however, if you wish to get one added to the application you will need to read this guide.
 
 ## Instructions
-1. Make a theme using a template or design your own.
+1. Make a theme using a template or design your own, make sure to place references and information surrounding the theme at the top of the file.
 2. Make a PR with the theme you created in the root of the repository.
 3. Submit the PR (Please include screenshots and accommodate Glasstron).
 4. If the PR is merged your theme will now be a part of Apple Music Electron, Congratulations!
@@ -20,3 +20,5 @@ Any user who has a bit of experience can go ahead and create a theme. You can cr
 * All themes should work correctly on any hardware and should not be dependant on any modules and/or elements of an operating system.
 
 Once you are ready with your theme, go to [here](https://github.com/cryptofyre/Apple-Music-Electron-Themes) and follow the instructions in the README file.
+
+Note: _Please do not steal/replicate themes unless you give them direct credit in the file._
