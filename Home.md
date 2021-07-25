@@ -30,7 +30,8 @@ This wiki will contain all the knowledge and instructions to compiling Apple Mus
 ### Credits
 [cryptofyre](https://github.com/cryptofyre),
 [Core](https://github.com/coredev-uk),
-[devilAPI](https://github.com/devilAPI),[Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for electron), and to all contributors!
+[devilAPI](https://github.com/devilAPI),[Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for electron), and to all contributors:
+
 <a href="https://github.com/cryptofyre/apple-music-electron/graphs/contributors">
 <img src="https://contributors-img.web.app/image?repo=cryptofyre/apple-music-electron"/>
 </a>
