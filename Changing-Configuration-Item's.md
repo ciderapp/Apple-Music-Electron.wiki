@@ -48,9 +48,9 @@ Once you have finished configuring the application, restart the application (mak
 
 Configuration on this version is very straightforward. There is by default global shortcuts to open the settings menu, open the wiki and open where your application data is stored (including themes)
 
-- Command/CTRL + ALT + S -> Opens Settings Menu (Can be configured)
-- Command/CTRL + ALT + H -> Opens our wiki
-- Command/CTRL + ALT + C -> Opens user folder
+- CTRL + ALT + S (Mac: ⌘ + ⌥ + S) -> Opens Settings Menu (Can be configured)
+- CTRL + ALT + H (Mac: ⌘ + ⌥ + H) -> Opens our wiki
+- CTRL + ALT + C (Mac: ⌘ + ⌥ + C) -> Opens user folder
 
 If you run the settings keybind or you click on your profile:
 
