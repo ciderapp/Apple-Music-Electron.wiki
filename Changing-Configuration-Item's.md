@@ -46,24 +46,26 @@ Once you have finished configuring the application, restart the application (mak
 <details>
   <summary>Configuration (v2.4.0 and later)</summary>
 
-  Configuration on this version is very straight forward. There is by default global shortcuts to open the settings menu, open the wiki and open where your appliaction data is stored (including themes)
-  * Command/CTRL + ALT + S -> Opens Settings Menu (Can be configured)
-  * Command/CTRL + ALT + H -> Opens our wiki
-  * Command/CTRL + ALT + C -> Opens user folder
+Configuration on this version is very straight forward. There is by default global shortcuts to open the settings menu, open the wiki and open where your appliaction data is stored (including themes)
 
-  If you run the settings keybind or you click on your profile:
-  
-  ![profile](https://i.imgur.com/raYCfSH.png) 
+- Command/CTRL + ALT + S -> Opens Settings Menu (Can be configured)
+- Command/CTRL + ALT + H -> Opens our wiki
+- Command/CTRL + ALT + C -> Opens user folder
 
-  then click App Settings:
+If you run the settings keybind or you click on your profile:
 
-  ![App Settings](https://i.imgur.com/B6GW21M.png) 
+![profile](https://i.imgur.com/raYCfSH.png)
 
-  or on later versions its called Preferences.
+then click App Settings:
 
-  All of the previous should of opened a GUI a lot like this:
+![App Settings](https://i.imgur.com/B6GW21M.png)
 
-  ![this](https://i.imgur.com/63OyTo3.png). 
+or on later versions its called Preferences.
 
-  Go through here and configure the application he way you want to, then restart the application (either through the prompt or through the taskbar icon (or close if you disabled closeButtonMinimize)) and your settings should be applied.
+All of the previous should of opened a GUI a lot like this:
+
+![this](https://i.imgur.com/63OyTo3.png).
+
+Go through here and configure the application he way you want to, then restart the application (either through the prompt or through the taskbar icon (or close if you disabled closeButtonMinimize)) and your settings should be applied.
+
 </details>
