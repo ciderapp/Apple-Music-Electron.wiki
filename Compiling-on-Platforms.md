@@ -23,6 +23,7 @@ Once you have those items on your machine, enter the command below. However, if 
 <details>
   <summary></summary>
 Please run the commands below via your terminal:
+
 ```
 git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git
 cd Apple-Music-Electron
@@ -42,6 +43,7 @@ _If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
   <summary></summary>
 
 Please run the command below via Powershell:
+
 ```
 git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn postinstall; yarn dist
 ```
