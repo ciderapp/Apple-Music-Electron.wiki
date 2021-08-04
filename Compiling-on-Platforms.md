@@ -25,7 +25,7 @@ yarn dist
 
 Windows (Powershell One Liner)
 ```
-git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn dist
+git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn postinstall; yarn dist
 ```
 
 
