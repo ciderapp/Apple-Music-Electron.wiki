@@ -7,8 +7,6 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 ## **Auth Mode**
  * Authmode is just used for to help resolve login issues. All you need to do is enable the configuration option `authMode` or in the new UI, there's a checkbox for it. **This should be disabled after login, it will cause issues if its enabled through normal application use.**
 
-
-
 ## **Clean Installation**
 * A simple clean installation can be done by uninstalling the application (on Windows this can be done the System Setting) and clearing all application data:
 * After you have uninstalled the application, you can begin by deleting the following folders if they exist:
@@ -34,10 +32,9 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 
 ## Common Issues
 
-### **Authentication Issues**
-* _This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below._
+#### Authentication Issues (Error Message `Item not available in your country` / `Apple Music is not available in your country or region`)
+*This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below.
 
-#### To fix
 <details>
   <summary>2.4.0 or greater </summary>
 
@@ -53,4 +50,7 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 
 
 </details>
+
+#### Configuration Missing Option (Error Message `'includes' of undefined`)
+* If you are experiencing errors that contain `'includes' of undefined` or something along those lines, delete the `preferences.json` file found in the same directory of your log file then restart.
 
