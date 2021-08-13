@@ -1,0 +1,1 @@
+![help us lord](https://raw.githubusercontent.com/Apple-Music-Electron/applemusicelectron.com/main/howitbe.png)
