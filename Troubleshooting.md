@@ -36,7 +36,13 @@ Troubleshooting can be done in a series of ways. Below is a list of the current 
 *This can range from error messages like 'Apple Music is not available in your country or region.' or 'Item not available in your country'. Anything along those lines should be resolved if you follow the steps below.
 
 <details>
-  <summary>2.4.0 or greater </summary>
+  <summary>2.5.0</summary>
+  
+* Follow the clean install guide above and make sure you do not have a VPN turned on.
+
+</details>
+<details>
+  <summary>2.4.0 </summary>
 
 * If you have done the previous and/or you are already on the v2.4.0 beta, then by simply turning on `authMode `in the settings menu which can be accessed by doing `CTRL + Alt + S` ( or `⌘ + ⌥ + S` on a Mac) or through clicking on your profile picture and clicking App Settings. `authMode `should only be enabled for login in and should be disabled for the rest of the time. However, if it does run better for you with `authMode`, leave it on.
 
