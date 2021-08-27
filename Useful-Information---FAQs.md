@@ -19,9 +19,6 @@
 
   You can simply open the settings menu by doing `CTRL + ALT + S (Mac: ⌘ + ⌥ + S)`, it can be configured under Advanced in the preferences menu.
   </details>
-
-***
-
 </details>
 
 <details>
