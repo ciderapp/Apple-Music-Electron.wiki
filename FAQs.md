@@ -27,7 +27,7 @@
 The location of your `main.log` file varies depending on your operating system. 
 * For Windows-based operating systems, the log file can be found at `%APPDATA%/Apple Music/logs/main.log`
 * For Linux users the log file can be found at `.config/Apple Music/logs/main.log`
-* For macOS the log file can be found at `Library/Application Support/Apple Music/logs/main.log`
+* For macOS the log file can be found at `Library/Application Support/Apple Music/logs/main.log` or `~/Library/Caches/AppleMusic/logs/main.log` (v2.5.1 and higher).
 </details>
 
 <details>
