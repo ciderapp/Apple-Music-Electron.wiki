@@ -2,7 +2,7 @@
 Troubleshooting can be done in a series of ways. Below is a list of the current methods you can troubleshoot issues with the application.
 
 ## **Log File**
-* The logging file can be found at `%APPDATA%\Apple Music\logs\main.log` on Windows (`~/Library/Logs/Apple Music` on macOS). This file should contain all you need to see what is causing issues in the application. The log file will show you what active function is being run and when CSS/JS is loaded. It overrides the `console.log` function, so if you add them in your code, it will be logged to the file.
+* For a quick and easy solution, turn on `verboseLogging` under advanced in the preferences menu and check the `main.log` file for any errors or information that can help. You can find your log path [here](https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/FAQs#2-how-to-find-the-log-file).
 
 ## **Auth Mode**
  * Authmode is just used for to help resolve login issues. All you need to do is enable the configuration option `authMode` or in the new UI, there's a checkbox for it. **This should be disabled after login, it will cause issues if its enabled through normal application use.**
