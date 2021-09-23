@@ -1,37 +1,36 @@
+#### 1. Accessing the Preferences (Settings) Menu
+
+
 <details>
-<summary>1. Accessing the Preferences (Settings) Menu</summary>
+<summary>Opening the Settings Menu when Logged In</summary>
 
-  <details>
-  <summary>Opening the Settings Menu when Logged In</summary>
+1. Click on your profile picture and a menu will appear
+<img alt="Click on Profile Picture" src="https://i.imgur.com/SbUgZRM.png" width="800" height="auto">
 
-  1. Click on your profile picture and a menu will appear
-  <img alt="Click on Profile Picture" src="https://i.imgur.com/SbUgZRM.png" width="800" height="auto">
+2. Click on Preferences and the preferences menu will appear
+<img alt="Click on Preferences" src="https://i.imgur.com/96i4Qe8.png" width="800" height="auto">
 
-  2. Click on Preferences and the preferences menu will appear
-  <img alt="Click on Preferences" src="https://i.imgur.com/96i4Qe8.png" width="800" height="auto">
-
-  3. Here is the settings menu
-  <img alt="Settings Menu" src="https://i.imgur.com/vtxfmSk.png" width="800" height="auto">
-  </details>
-
-  <details>
-  <summary>Opening the Settings Menu with Keyboard Shortcut</summary>
-
-  You can simply open the settings menu by doing `CTRL + ALT + S (Mac: ⌘ + ⌥ + S)`, it can be configured under Advanced in the preferences menu.
-  </details>
+3. Here is the settings menu
+<img alt="Settings Menu" src="https://i.imgur.com/vtxfmSk.png" width="800" height="auto">
 </details>
 
 <details>
-<summary>2. How to Find the Log File</summary>
+<summary>Opening the Settings Menu with Keyboard Shortcut</summary>
+
+You can simply open the settings menu by doing `CTRL + ALT + S (Mac: ⌘ + ⌥ + S)`, it can be configured under Advanced in the preferences menu.
+</details>
+
+***
+
+#### 2. How to Find the Log File
 
 The location of your `main.log` file varies depending on your operating system. 
 * For Windows-based operating systems, the log file can be found at `%APPDATA%/Apple Music/logs/main.log`
 * For Linux users the log file can be found at `.config/Apple Music/logs/main.log`
 * For macOS the log file can be found at `Library/Application Support/Apple Music/logs/main.log` or `~/Library/Caches/AppleMusic/logs/main.log` (v2.5.0 and higher).
-</details>
 
-<details>
-<summary>3. MPRIS Integration Information</summary>
+***
+
+#### 3. MPRIS Integration Information
 
 For those who are using Linux and intend on using a script to display song information, you can utilise the Apple Music Electron MPRIS integration with the `org.mpris.MediaPlayer2.AppleMusic` or AppleMusic identifier. If you wish to find out more about MPRIS, visit the [arch wiki page](https://wiki.archlinux.org/title/MPRIS).
-</details>
