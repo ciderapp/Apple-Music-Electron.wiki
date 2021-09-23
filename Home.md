@@ -35,6 +35,10 @@ This wiki will contain all the knowledge and instructions to compiling Apple Mus
 <img src=https://img.shields.io/badge/-Themes-blue?style=for-the-badge
 "/>
 </a>
+<a href="https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/FAQs">
+<img src=https://img.shields.io/badge/-FAQs-green?style=for-the-badge
+"/>
+</a>
 
 
 
