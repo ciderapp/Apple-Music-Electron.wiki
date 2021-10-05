@@ -1,22 +1,34 @@
-### Designing your own CSS theme is pretty advanced so if your unable to do it then don't do it.
-However, if you are indeed capable of making CSS themes you can use the [template](https://github.com/cryptofyre/Apple-Music-Electron-Themes) in the theme repo's root directory file named `Template.css`
+<details>
+  <summary>How to create themes for Apple Music Electron</summary>
 
-Once your done designing and making your theme make a PR to this [repository](https://github.com/cryptofyre/Apple-Music-Electron-Themes) in the repo's root directory.
+Themes are very straight forward, if you have any knowledge in CSS you will find this process easy. Just find your application path using [this FAQ](https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/FAQs#3-how-to-find-the-application-data-directory).
 
-## Using your CSS or pre-existing CSS themes.
-Themes are capable of being chosen by either dropping your css file into the `assets/themes/` directory (if your making your own) or if your not you can just continue with the next step.
+In this directory you can find all the information you need. If you go into the `themes` directory, you can find all the themes that are currently downloaded on your installation, these are all cloned from [here](https://github.com/Apple-Music-Electron/Apple-Music-Electron-Themes) everytime you check the `overwriteThemes` in the advanced category in the settings. **If you are developing themes, do not check this as it will wipe your themes directory**.
 
-### Set the theme in the `config.json` file.
-**Disclaimer: do not add the .css extension to the theme while inputting it into the `config.json` file.**
+Use the `Template.css` file in that directory and the existing themes to design your own. Once you've created the file and have defined the base metadata:
+```css
+/*
+ * @name ThemeName
+ * @author YouName (GitHub Link)
+ * @description A good description
+*/
+```
+If you restart the app, the theme name should appear in the themes list found in the visual category, select it and restart and your theme will be applied.
 
-Open the `config.json` file in your respected text editor and find the `cssTheme` option as seen below
+####Requirements for Merging
+*If you wish to get your theme on the main repository for the application, you will need to complete the following in order for it to be accepted.*
+- Provide metadata tags with correct information with a clear description.
+- Provide support for any transparency (Using `--transparency`)
+- Provide clear support for light/dark mode (I.e. using `prefers-color-scheme:dark`). Ideally we would like support for both light and dark mode.
+- Provide a good-looking theme. 
 
-![cssTheme](https://i.imgur.com/HFxNifm.png)
+Once you are done open a [Pull Request](https://github.com/Apple-Music-Electron/Apple-Music-Electron-Themes/pulls).
 
-Next, add your filename (not the extension just the filename) that you put into the `/assets/themes` folder if you made it yourself otherwise input the filename of a pre-existing theme in that folder and place it in-between the quotes.
+If you have any further additions that you wish to add to the application that are not themes, take a look at our contributing guide.
+</details>
 
-After your done it should look like this.
+<details>
+  <summary>How to create plugins for Apple Music Electron</summary>
 
-![Finished CSS](https://i.imgur.com/XzO1xnV.png)
-
-And your done! Recompile and see the changes.
+(Coming Soon)
+</details>

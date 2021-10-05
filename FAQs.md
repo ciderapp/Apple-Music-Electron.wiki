@@ -31,6 +31,15 @@ The location of your `main.log` file varies depending on your operating system.
 
 ***
 
-#### 3. MPRIS Integration Information
+#### 3. How to Find the Application Data Directory
+
+The location of your application data varies depending on your operating system.
+* For Windows-based operating systems, the path is `%APPDATA%/Apple Music/`
+* For Linux users, the appdata can be found in `.config/Apple Music/` or `.cache/AppleMusic/` (v2.5.0 and higher).
+* For macOS the path is `Library/Application Support/Apple Music/` or `~/Library/Caches/AppleMusic/` (v2.5.0 and higher).
+
+***
+
+#### 4. MPRIS Integration Information
 
 For those who are using Linux and intend on using a script to display song information, you can utilise the Apple Music Electron MPRIS integration with the `org.mpris.MediaPlayer2.AppleMusic` or AppleMusic identifier. If you wish to find out more about MPRIS, visit the [arch wiki page](https://wiki.archlinux.org/title/MPRIS).
