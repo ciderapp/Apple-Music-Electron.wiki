@@ -21,6 +21,9 @@ If you restart the app, the theme name should appear in the themes list found in
 - Provide support for any transparency (Using `--transparency`)
 - Provide clear support for light/dark mode (I.e. using `prefers-color-scheme:dark`). Ideally, we would like support for both light and dark mode.
 - Provide a good-looking theme. 
+- The theme should work correctly on any hardware and should not be dependent on any modules and/or elements of an operating system.
+- The theme should not be plagiarized or copied without crediting the author.
+- Have screenshots of the theme provided in the Pull Request.
 
 Once you are done open a [Pull Request](https://github.com/Apple-Music-Electron/Apple-Music-Electron-Themes/pulls).
 
