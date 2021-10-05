@@ -17,7 +17,7 @@
 </p>
 
 # Home
-This wiki will contain all the knowledge and instructions to compiling Apple Music Electron and or debugging to submit a issue report so that I can fix it or another contributor can fix it.
+This wiki contains a knowledge base of any information you may require when using our application. See below for common pages and for help on fixing issues that you are getting. We also have information on theme design, and compiling the application. If you want to help out with the development of the application, feel free to open a Pull Request and we'll try our best to implement what you are adding.
 
 ### **Common Pages**
 <a href="https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/Troubleshooting">
