@@ -24,7 +24,7 @@ If you restart the app, the theme name should appear in the themes list found in
 
 Once you are done open a [Pull Request](https://github.com/Apple-Music-Electron/Apple-Music-Electron-Themes/pulls).
 
-If you have any further additions that you wish to add to the application that are not themes, take a look at our contributing guide.
+If you have any further additions that you wish to add to the application that are not themes, take a look at our [contributing guide](https://github.com/Apple-Music-Electron/Apple-Music-Electron/wiki/Contributing).
 </details>
 
 <details>
