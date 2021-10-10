@@ -15,7 +15,7 @@ All languages are accepted, however it's best to use English in PRs/Issues as tr
 ### Issues
 
 - Issues are created [here](https://github.com/Apple-Music-Electron/Apple-Music-Electron/issues/new).
-- Stick to the templates provided, if you fail.
+- Stick to the templates provided, if you fail to do so the issue will be ignored.
 - **Please check pinned / old issues before opening an issue.**
 
 ***
