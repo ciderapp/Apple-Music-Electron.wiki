@@ -18,7 +18,7 @@ Once you have those items on your machine, enter the command below. If you run i
 ## Instructions
 
 <details>
-  <summary>MacOS / Linux</summary>
+  <summary>macOS / Linux</summary>
 Please run the commands below via your terminal:
 
 ```
