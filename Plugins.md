@@ -28,7 +28,7 @@ Navigate to <code>~/Library/Application Support/AppleMusic</code>
 <li>Relaunch Apple Music Electron</li>
 </ul>
 
-<h1>Development</h1>
+<a name="development"></a><h1>Development</h1>
 <h2>Getting Started</h2>
 To get started developing a plugin create a new <code>.js</code> file in the plugins folder.
 In this plugin.js file add a comment block to the top of your file in this format, and fill in the information: <br>
