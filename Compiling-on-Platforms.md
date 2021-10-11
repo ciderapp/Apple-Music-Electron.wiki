@@ -30,7 +30,7 @@ yarn dist
 
 After you compile your app, it should be in the source directory inside the `dist` folder.
 
-_If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
+> _If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
 
 ***
 </details>
@@ -46,7 +46,7 @@ git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electr
 
 After you compile your app, it should be in the source directory inside the `dist` folder.
 
-_If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
+> _If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
 ***
 
 </details>
