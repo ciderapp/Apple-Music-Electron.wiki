@@ -46,8 +46,11 @@ To get started developing a plugin create a new <code>.js</code> file in the plu
 In this plugin.js file add a comment block to the top of your file in this format, and fill in the information: <br>
 <img src="https://i.imgur.com/0ps9tXq.png"/><br>
 After that you're good to go!  You can now start developing your plugin, we provide a <a href="#helper-class">helper class</a> with common Apple Music event handlers and functions that can speed up development.  As well as several ipcRenderer messages that can be viewed <a href="#ipc-messages">here</a>.
-<br><br>
-<a href="https://gist.github.com/booploops/b63be94c490a572fdce6cdad9edceffd">Example Plugin</a>
+
+<h3>Development Resources</h3>
+<a href="https://gist.github.com/booploops/b63be94c490a572fdce6cdad9edceffd">Example plugin</a>
+<br>
+<a href="https://developer.apple.com/documentation/musickitjs">MusicKit JS documentation</a>
 
 <a name="helper-class"></a><h2>Helper Class</h2>
 
