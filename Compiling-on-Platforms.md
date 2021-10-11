@@ -4,7 +4,7 @@ For most platforms, this is extremely straightforward as it only requires **1** 
 Run the command associated with your platform below to compile but if that doesn't work continue reading.
 
 ### Requirements:
-* [Node.JS](https://nodejs.org/) (13+ preferably.)
+* [Node.js](https://nodejs.org/) (13+ preferably.)
 * [yarn](https://www.npmjs.com/package/yarn) (_optional but recommended_)
 * [Git](https://git-scm.com/)
 * [windows-build-tools](https://www.npmjs.com/package/windows-build-tools) (_If on Windows. Should be installed with Node.js install but install this if you are having errors saying you do not have Visual Studio or VS19_)
