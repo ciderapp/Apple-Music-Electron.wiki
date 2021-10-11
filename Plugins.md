@@ -2,6 +2,9 @@
   <b>IMPORTANT: This guide applies to 3.0.0 only.  Version 3.0.0 is still in active development and this page is subject to change.</b>
 </div>
 
+<br>
+<br>
+
 <b>Table of Contents</b>  
 * [Installation](#installation)
   * [Windows](#getting-started-windows)
