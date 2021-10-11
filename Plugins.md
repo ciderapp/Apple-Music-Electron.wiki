@@ -2,9 +2,18 @@
   <b>IMPORTANT: This guide applies to 3.0.0 only.  Version 3.0.0 is still in active development and this page is subject to change.</b>
 </div>
 
-<h1>Installation</h1>
-<h2>Getting Started</h2>
-<h3>Windows</h3>
+##### Table of Contents  
+* [Installation](#installation)
+  * [Windows](#getting-started-windows)
+  * [macOS](#getting-started-macos)
+* [Development](#development)
+  * [Getting Started](#getting-started-development)
+  * [Helper Class](#helper-class)
+  * [ipcRenderer Messages](#ipc-messages)
+  * [DevTools](#devtools)
+
+<a name="installation"></a><h1>Installation</h1>
+<a name="getting-started-windows"></a><h3>Windows</h3>
 <ul>
 <li>Navigate to <code>%appdata%\AppleMusic</code>
 <ul>
@@ -15,7 +24,7 @@
 <li>Copy the plugins <code>.js</code> files to the new <code>plugins</code> directory</li>
 <li>Relaunch Apple Music Electron</li>
 </ul>
-<h3>macOS</h3>
+<a name="getting-started-macos"></a><h3>macOS</h3>
 <ul>
 <li>
 Navigate to <code>~/Library/Application Support/AppleMusic</code>
@@ -29,7 +38,7 @@ Navigate to <code>~/Library/Application Support/AppleMusic</code>
 </ul>
 
 <a name="development"></a><h1>Development</h1>
-<h2>Getting Started</h2>
+<a name="getting-started-development"></a><h2>Getting Started</h2>
 To get started developing a plugin create a new <code>.js</code> file in the plugins folder.
 In this plugin.js file add a comment block to the top of your file in this format, and fill in the information: <br>
 <img src="https://i.imgur.com/0ps9tXq.png"/><br>
@@ -347,3 +356,8 @@ Close the window, respecting the users close window behavior
 
 </tbody>
 </table>
+
+<a name="devtools"></a><h2>DevTools</h2>
+Go to Preferences > Advanced Settings > Advanced Development Settings and enable DevTools.
+<br>
+Once relaunched pressing <code>CTRL + SHIFT + I</code> will bring up the DevTools.
