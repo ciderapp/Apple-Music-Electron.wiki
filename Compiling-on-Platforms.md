@@ -5,7 +5,6 @@ Run the command associated with your platform below to compile but if that doesn
 
 ### Requirements:
 * [Node.js](https://nodejs.org/) (13+ preferably.)
-* [yarn](https://www.npmjs.com/package/yarn) (_optional but recommended_)
 * [Git](https://git-scm.com/)
 * [windows-build-tools](https://github.com/nodejs/node-gyp#on-windows) (_If on Windows. Should be installed with Node.js install but install this if you are having errors saying you do not have Visual Studio or VS19_)
 
@@ -42,12 +41,11 @@ After you compile your app, it should be in the source directory inside the `dis
 Please run the command below via Powershell:
 
 ```
-git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn install; yarn postinstall; yarn dist
+git clone https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; npx npm run init; npx npm dist;
 ```
 
 After you compile your app, it should be in the source directory inside the `dist` folder.
 
-> _If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
 ***
 
 </details>
