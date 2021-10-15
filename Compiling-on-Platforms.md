@@ -1,15 +1,15 @@
+## Disclaimer (Before proceeding read the following):
+**Compiling the application is only for advanced users. Apple Music Electron in a compiled state MAY include issues. If you experience these issues and have not modified the code, open an issue. But any issues originated by your own code, are not our responsibility. Any bugs you do encounter do not reflect the applications state in any way. If you are looking for a stable version download the latest [release](https://github.com/Apple-Music-Electron/Apple-Music-Electron/releases), but please refrain from using incomplete version bugs as the face of the application. If you experience issues whilst compiling, support is only provided to an extent, if it is not evident that you have CLI knowledge we will not provide support and will advise you to use the release build.**
+
 ## How to compile Apple Music Electron
 For most platforms, this is extremely straightforward as it only requires **1** simple CLI command to get it up and running.
-
 Run the command associated with your platform below to compile but if that doesn't work continue reading.
 
 ### Requirements:
 * [Node.js](https://nodejs.org/) (13+ preferably.)
-* [Yarn](https://yarnpkg.com/)
-* [Git](https://git-scm.com/)
+* [Yarn](https://yarnpkg.com/) (_Not entirely necessary, `npm` can be used if you prefer_)
+* [Git](https://git-scm.com/) (_Needed for clone the repository_)
 * [windows-build-tools](https://github.com/nodejs/node-gyp#on-windows) (_If on Windows. Should be installed with Node.js install but install this if you are having errors saying you do not have Visual Studio or VS19_)
-
-* [![Apple Music](https://img.shields.io/badge/Apple_Music_Account-9933CC?style=flat&logo=apple-music&logoColor=white)](https://www.apple.com/apple-music/)
 * Simple Command Line Knowledge
 * Code Editor/IDE (_optional but recommended if you intend on editing files_)
 
@@ -43,6 +43,11 @@ Please run the command below via Powershell:
 
 ```
 git clone https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn; yarn dist;
+```
+
+Some users may have their ExecutionPolicy blocking the previous command. In which case run the following:
+```
+git clone https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; npx yarn; npx yarn dist;
 ```
 
 After you compile your app, it should be in the source directory inside the `dist` folder.
