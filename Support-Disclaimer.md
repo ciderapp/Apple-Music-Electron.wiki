@@ -8,7 +8,7 @@ If you experience issues in the compiling process, support is only provided to a
 
 ### Support (Nightly/Beta Releases)
 
-In Nightly/Beta releases the same applies as with normal releases: Support is fully provided. However, with these types of releases, you need to remember that they are non-stable releases and you may encounter issues and that these builds of the application do not reflect the complete state of the app in any way.
+In Nightly/Beta releases the same applies as with normal releases: Support is fully provided and feel free to open an Issue on GitHub if you have problems. However, with these types of releases, you need to remember that they are non-stable releases and you may encounter issues and that these builds of the application do not reflect the complete state of the app in any way.
 
 ### Support (Third Party)
 
