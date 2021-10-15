@@ -43,9 +43,7 @@ This wiki contains a knowledge base of any information you may require when usin
 ## App Credits and Disclaimers
 
 ### Credits
-[cryptofyre](https://github.com/cryptofyre),
-[Core](https://github.com/coredev-uk),
-[devilAPI](https://github.com/devilAPI),[Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for electron), and to all contributors:
+[Apple-Music-Electron Team](https://github.com/Apple-Music-Electron), [Apple](https://apple.com), [castlabs](https://github.com/castlabs) (for Electron fork), and to all contributors:
 
 <a href="https://github.com/cryptofyre/apple-music-electron/graphs/contributors">
 <img src="https://contributors-img.web.app/image?repo=cryptofyre/apple-music-electron"/>
