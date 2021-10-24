@@ -43,7 +43,7 @@ Fetches a value from the configuration.
 
 `ipcRenderer.invoke('setStoreValue', key, value)`
 * `key` String - The configuration value you are aiming to change (I.e. `general.discordRPC`)
-* `value` - The value you wish to set the config value to. (Must be JSON serializable)
+* `value` Any - The value you wish to set the config value to. (Must be JSON serializable)
 Sets a configuration value
 
 ***
