@@ -33,7 +33,7 @@ Read more about what you can do by reading the [electron-store documentation](ht
 
 ***
 
-`ipcRenderer.invoke('getStoreValue', item, defaultValue)`
+`ipcRenderer.invoke('getStoreValue', item[, defaultValue])`
 * `item` String - The value you want to get from the config
 * `defaultValue` Bool (Optional) - Gets the default value of an item if the config doesn't exist
 
