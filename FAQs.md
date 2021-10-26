@@ -61,7 +61,7 @@ The Snap Store version of Discord is known to have issues with DiscordRPC.
 <summary>Permissions</summary>
 
 Ensure that you are running Discord on a level that is below Apple Music Electron. If Discord is being elevated, Apple Music Electron will be unable to connect.
-<details>
+</details>
 
 ***
 
