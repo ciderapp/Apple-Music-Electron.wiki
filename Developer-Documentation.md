@@ -129,6 +129,10 @@ this.AddMenuItem({ Text: "My Text", OnClick: ()=>{ alert("Hello world!") } })
 
 ***
 
+We will only document the mainly useful ipcMessages, if you want to know all the ipcMessages that we use, see [`handler.js`](https://github.com/Apple-Music-Electron/Apple-Music-Electron/blob/master/resources/functions/handler.js#L358)
+
+***
+
 `ipcRenderer.send("minimize")` [**Function**]
 
 Minimizes the application.
