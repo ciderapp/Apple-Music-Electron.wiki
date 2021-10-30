@@ -21,6 +21,7 @@ Sets a value from the electron-store configuration.
 ***
 
 `app.cfg.store` [**Function**]
+
 Fetches the entire electron-store configuration
 
 ***
