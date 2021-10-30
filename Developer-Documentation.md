@@ -68,11 +68,6 @@ Fetches the entire electron-store configuration.
 
 ***
 
-The AMEPluginHelper class is available with common events and functions to help you develop your plugin, without having to reinvent the wheel.
-More events and functions are being added as development continues, here are the available class methods:
-
-***
-
 `Start` [**Event Handler**]
 
 Executes once the application and web player has finished loading.
