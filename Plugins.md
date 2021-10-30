@@ -12,9 +12,7 @@
 * [Development](#development)
   * [Getting Started](#getting-started-development)
   * [Helper Class](#helper-class)
-  * [ipcRenderer Messages](#ipc-messages)
   * [DevTools](#devtools)
-  * [Settings](#settings)
 
 <a name="installation"></a><h1>Installation</h1>
 <a name="getting-started-windows"></a><h3>Windows</h3>
