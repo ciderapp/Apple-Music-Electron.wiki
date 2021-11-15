@@ -34,6 +34,8 @@ After you compile your app, it should be in the source directory inside the `dis
 
 > _If using `npm` only, replace the yarn commands with `npm i` and `npm run dist`_
 
+> _Please also note that the **macOS build currently will be unable to play Music**. This is a result of the application not being signed._
+
 ***
 </details>
 
