@@ -14,7 +14,7 @@ Run the command associated with your platform below to compile but if that doesn
 * Simple Command Line Knowledge
 * Code Editor/IDE (_optional but recommended if you intend on editing files_)
 
-Once you have those items on your machine, enter the command below. If you run into any compilation issues, please create an [issue](https://github.com/Apple-Music-Electron/Apple-Music-Electron/issues/new?assignees=&labels=compiling+bug&template=bug_report.md&title=[BUG]+).
+Once you have those items on your machine, enter the command below. If you run into any compilation issues, please create an [issue](https://github.com/ciderapp/Apple-Music-Electron/issues/new?assignees=&labels=compiling+bug&template=bug_report.md&title=[BUG]+).
 <br />
 
 ## Instructions
@@ -24,7 +24,7 @@ Once you have those items on your machine, enter the command below. If you run i
 Please run the commands below via your terminal:
 
 ```
-git clone --recursive https://github.com/Apple-Music-Electron/Apple-Music-Electron.git
+git clone --recursive https://github.com/ciderapp/Apple-Music-Electron.git
 cd Apple-Music-Electron
 yarn install
 yarn dist
@@ -45,12 +45,12 @@ After you compile your app, it should be in the source directory inside the `dis
 Please run the command below via Powershell:
 
 ```
-git clone https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn; yarn dist;
+git clone https://github.com/ciderapp/Apple-Music-Electron.git; cd Apple-Music-Electron; yarn; yarn dist;
 ```
 
 Some users may have their ExecutionPolicy blocking the previous command. In which case run the following:
 ```
-git clone https://github.com/Apple-Music-Electron/Apple-Music-Electron.git; cd Apple-Music-Electron; npx yarn; npx yarn dist;
+git clone https://github.com/ciderapp/Apple-Music-Electron.git; cd Apple-Music-Electron; npx yarn; npx yarn dist;
 ```
 
 After you compile your app, it should be in the source directory inside the `dist` folder.
