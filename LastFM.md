@@ -1,4 +1,4 @@
-| ⚠️ | **These steps are for connecting LastFM in version 2.5.0 and earlier. ** | ⚠️ |
+| ⚠️ | These steps are for connecting LastFM in version 2.5.0 and earlier. | ⚠️ |
 |-------------  |-------------  |-------------  |
 
 # LastFM Support!
