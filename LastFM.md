@@ -1,3 +1,6 @@
+| ⚠️ | **These steps are for connecting LastFM in version 2.5.0 and earlier. ** | ⚠️ |
+|-------------  |-------------  |-------------  |
+
 # LastFM Support!
 Setting up LastFM is easy as visting a site and copying your auth key!
 
